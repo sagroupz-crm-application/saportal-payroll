@@ -1,0 +1,294 @@
+openapi: 3.0.3
+info:
+  title: "SA Portal Payroll API"
+  version: 1.0.0
+  description: "Generated from the current Go route registrations. Source: routes/routes.go."
+servers:
+  - url: http://localhost:8010
+paths:
+  /api/v1/payroll/payslips:
+    get:
+      operationId: get_api_v1_payroll_payslips
+      summary: "GET /api/v1/payroll/payslips"
+      tags: ["payroll"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/payslips/export:
+    get:
+      operationId: get_api_v1_payroll_payslips_export
+      summary: "GET /api/v1/payroll/payslips/export"
+      tags: ["payroll"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/payslips/{id}:
+    get:
+      operationId: get_api_v1_payroll_payslips_id
+      summary: "GET /api/v1/payroll/payslips/{id}"
+      tags: ["payroll"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/structures:
+    get:
+      operationId: get_api_v1_payroll_structures
+      summary: "GET /api/v1/payroll/structures"
+      tags: ["payroll"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /healthz:
+    get:
+      operationId: get_healthz
+      summary: "GET /healthz"
+      tags: ["payroll"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /openapi.yaml:
+    get:
+      operationId: get_openapi_yaml
+      summary: "GET /openapi.yaml"
+      tags: ["payroll"]
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/payslips/generate:
+    post:
+      operationId: post_api_v1_payroll_payslips_generate
+      summary: "POST /api/v1/payroll/payslips/generate"
+      tags: ["payroll"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/payslips/{id}/finalize:
+    post:
+      operationId: post_api_v1_payroll_payslips_id_finalize
+      summary: "POST /api/v1/payroll/payslips/{id}/finalize"
+      tags: ["payroll"]
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: {type: string}
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+  /api/v1/payroll/structures:
+    put:
+      operationId: put_api_v1_payroll_structures
+      summary: "PUT /api/v1/payroll/structures"
+      tags: ["payroll"]
+      security:
+        - bearerAuth: []
+        - cookieAuth: []
+      responses:
+        '200':
+          description: "Successful response"
+          content:
+            application/json:
+              schema: {}
+        '400':
+          description: Bad request
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '401':
+          description: Authentication required
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+        '403':
+          description: Permission denied
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Error'}
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: sap_access
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: {type: string}
+            message: {type: string}
